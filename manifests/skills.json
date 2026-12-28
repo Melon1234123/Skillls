@@ -1292,6 +1292,278 @@
       "installation": "snapshot",
       "origin": "local skill; added 2026-10-23",
       "upstream": "https://github.com/Melon1234123/rough-handwriting-notes"
+    },
+    {
+      "id": "architect",
+      "name": "architect",
+      "path": "skills/architect/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/architect"
+    },
+    {
+      "id": "arena",
+      "name": "arena",
+      "path": "skills/arena/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/arena"
+    },
+    {
+      "id": "automate-me",
+      "name": "automate-me",
+      "path": "skills/automate-me/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/automate-me"
+    },
+    {
+      "id": "figure-it-out",
+      "name": "figure-it-out",
+      "path": "skills/figure-it-out/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/figure-it-out"
+    },
+    {
+      "id": "how",
+      "name": "how",
+      "path": "skills/how/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/how"
+    },
+    {
+      "id": "interrogate",
+      "name": "interrogate",
+      "path": "skills/interrogate/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/interrogate"
+    },
+    {
+      "id": "poteto-mode",
+      "name": "poteto-mode",
+      "path": "skills/poteto-mode/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/poteto-mode"
+    },
+    {
+      "id": "principle-boundary-discipline",
+      "name": "principle-boundary-discipline",
+      "path": "skills/principle-boundary-discipline/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-boundary-discipline"
+    },
+    {
+      "id": "principle-build-the-lever",
+      "name": "principle-build-the-lever",
+      "path": "skills/principle-build-the-lever/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-build-the-lever"
+    },
+    {
+      "id": "principle-encode-lessons-in-structure",
+      "name": "principle-encode-lessons-in-structure",
+      "path": "skills/principle-encode-lessons-in-structure/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-encode-lessons-in-structure"
+    },
+    {
+      "id": "principle-exhaust-the-design-space",
+      "name": "principle-exhaust-the-design-space",
+      "path": "skills/principle-exhaust-the-design-space/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-exhaust-the-design-space"
+    },
+    {
+      "id": "principle-experience-first",
+      "name": "principle-experience-first",
+      "path": "skills/principle-experience-first/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-experience-first"
+    },
+    {
+      "id": "principle-fix-root-causes",
+      "name": "principle-fix-root-causes",
+      "path": "skills/principle-fix-root-causes/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-fix-root-causes"
+    },
+    {
+      "id": "principle-foundational-thinking",
+      "name": "principle-foundational-thinking",
+      "path": "skills/principle-foundational-thinking/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-foundational-thinking"
+    },
+    {
+      "id": "principle-guard-the-context-window",
+      "name": "principle-guard-the-context-window",
+      "path": "skills/principle-guard-the-context-window/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-guard-the-context-window"
+    },
+    {
+      "id": "principle-laziness-protocol",
+      "name": "principle-laziness-protocol",
+      "path": "skills/principle-laziness-protocol/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-laziness-protocol"
+    },
+    {
+      "id": "principle-make-operations-idempotent",
+      "name": "principle-make-operations-idempotent",
+      "path": "skills/principle-make-operations-idempotent/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-make-operations-idempotent"
+    },
+    {
+      "id": "principle-migrate-callers-then-delete-legacy-apis",
+      "name": "principle-migrate-callers-then-delete-legacy-apis",
+      "path": "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-migrate-callers-then-delete-legacy-apis"
+    },
+    {
+      "id": "principle-minimize-reader-load",
+      "name": "principle-minimize-reader-load",
+      "path": "skills/principle-minimize-reader-load/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-minimize-reader-load"
+    },
+    {
+      "id": "principle-never-block-on-the-human",
+      "name": "principle-never-block-on-the-human",
+      "path": "skills/principle-never-block-on-the-human/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-never-block-on-the-human"
+    },
+    {
+      "id": "principle-outcome-oriented-execution",
+      "name": "principle-outcome-oriented-execution",
+      "path": "skills/principle-outcome-oriented-execution/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-outcome-oriented-execution"
+    },
+    {
+      "id": "principle-prove-it-works",
+      "name": "principle-prove-it-works",
+      "path": "skills/principle-prove-it-works/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-prove-it-works"
+    },
+    {
+      "id": "principle-redesign-from-first-principles",
+      "name": "principle-redesign-from-first-principles",
+      "path": "skills/principle-redesign-from-first-principles/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-redesign-from-first-principles"
+    },
+    {
+      "id": "principle-separate-before-serializing-shared-state",
+      "name": "principle-separate-before-serializing-shared-state",
+      "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-separate-before-serializing-shared-state"
+    },
+    {
+      "id": "principle-sequence-verifiable-units",
+      "name": "principle-sequence-verifiable-units",
+      "path": "skills/principle-sequence-verifiable-units/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-sequence-verifiable-units"
+    },
+    {
+      "id": "principle-subtract-before-you-add",
+      "name": "principle-subtract-before-you-add",
+      "path": "skills/principle-subtract-before-you-add/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-subtract-before-you-add"
+    },
+    {
+      "id": "principle-type-system-discipline",
+      "name": "principle-type-system-discipline",
+      "path": "skills/principle-type-system-discipline/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/principle-type-system-discipline"
+    },
+    {
+      "id": "reflect",
+      "name": "reflect",
+      "path": "skills/reflect/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/reflect"
+    },
+    {
+      "id": "setup-pstack",
+      "name": "setup-pstack",
+      "path": "skills/setup-pstack/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/setup-pstack"
+    },
+    {
+      "id": "show-me-your-work",
+      "name": "show-me-your-work",
+      "path": "skills/show-me-your-work/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/show-me-your-work"
+    },
+    {
+      "id": "tdd",
+      "name": "tdd",
+      "path": "skills/tdd/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/tdd"
+    },
+    {
+      "id": "typescript-best-practices",
+      "name": "typescript-best-practices",
+      "path": "skills/typescript-best-practices/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/typescript-best-practices"
+    },
+    {
+      "id": "unslop",
+      "name": "unslop",
+      "path": "skills/unslop/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/unslop"
+    },
+    {
+      "id": "why",
+      "name": "why",
+      "path": "skills/why/SKILL.md",
+      "installation": "snapshot",
+      "origin": "poteto/plugins pstack Codex edition; added 2026-12-28",
+      "upstream": "https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills/why"
     }
   ],
   "plugins": [

@@ -50,3 +50,11 @@ git checkout c5f3d5bfc694a812012729841e9697223e4f2130
 ## 黑底白字 · 笨拙手写（2026-10-23 新增）
 
 需要宿主提供图片编辑能力，Codex 优先使用内置 imagegen。技能本身不含执行脚本，不要求额外 Python 依赖；安装文件不代表目标宿主具有图片编辑工具，也不自动配置付费 API。
+
+## pstack
+
+34 个目录需要保存在同一技能目录下，工作流会引用同级技能。Codex 使用 `$poteto-mode` 等名称调用。29 个技能沿用上游的显式调用设置，另外 5 个可自动匹配，分别是 `how`、`why`、`setup-pstack`、`typescript-best-practices` 和 `unslop`。
+
+- [Codex 适配说明](../skills/poteto-mode/references/codex.md)列出了 Cursor 工具在 Codex 的对应操作。安装器只恢复技能文件，不安装 Cursor、设置全局模型、读取会话或连接第三方服务。
+- 并行尝试与交叉审查取决于宿主提供的子代理和模型。只用一个模型开展的多次审查应注明这一限制。查找历史决策时，仅使用已授权且与任务相关的资料。
+- `show-me-your-work` 的可选日志脚本使用 Bash 和常用命令行工具。需要记录时在本地运行，分享前检查是否包含私有信息。

@@ -2,14 +2,48 @@
 
 2026-09-16 本机盘点：108 个快照入口、41 个插件入口、6 个系统入口。
 
-2026-10-20 新增 WPS PPT转图片版，2026-10-23 再增黑底白字手写技能，当前为110个快照入口，共157个技能入口。
+2026-10-20 新增 WPS PPT转图片版，2026-10-23 再增黑底白字手写技能，2026-12-28 新增 pstack 的 34 个技能。当前有 144 个快照入口，共 191 个技能入口。
 
-## 本仓库安装（110）
+## 本仓库安装（144）
 
 所有这些条目由 `python3 install.py --agent codex` 安装；其他 agent 更换参数。来源未知不影响快照恢复，但不把推测来源写成已证实来源。
 
 | 技能 | 文件 | 来源 |
 | --- | --- | --- |
+| poteto-mode | [按任务选择工程流程](../skills/poteto-mode/SKILL.md) | [pstack](SOURCES.md) |
+| architect | [设计接口和模块边界](../skills/architect/SKILL.md) | [pstack](SOURCES.md) |
+| arena | [并行尝试与比较方案](../skills/arena/SKILL.md) | [pstack](SOURCES.md) |
+| automate-me | [提炼个人工作习惯](../skills/automate-me/SKILL.md) | [pstack](SOURCES.md) |
+| figure-it-out | [为复杂任务设计验证流程](../skills/figure-it-out/SKILL.md) | [pstack](SOURCES.md) |
+| how | [梳理代码和运行路径](../skills/how/SKILL.md) | [pstack](SOURCES.md) |
+| interrogate | [从不同角度审查代码改动](../skills/interrogate/SKILL.md) | [pstack](SOURCES.md) |
+| reflect | [复盘任务并提出技能改进](../skills/reflect/SKILL.md) | [pstack](SOURCES.md) |
+| setup-pstack | [配置角色模型偏好](../skills/setup-pstack/SKILL.md) | [pstack](SOURCES.md) |
+| show-me-your-work | [记录关键决策与验证证据](../skills/show-me-your-work/SKILL.md) | [pstack](SOURCES.md) |
+| tdd | [用回归测试复现并修复缺陷](../skills/tdd/SKILL.md) | [pstack](SOURCES.md) |
+| typescript-best-practices | [检查 TypeScript 类型设计](../skills/typescript-best-practices/SKILL.md) | [pstack](SOURCES.md) |
+| unslop | [精简文字并改善表达](../skills/unslop/SKILL.md) | [pstack](SOURCES.md) |
+| why | [追溯历史设计决策](../skills/why/SKILL.md) | [pstack](SOURCES.md) |
+| principle-boundary-discipline | [在系统边界校验输入](../skills/principle-boundary-discipline/SKILL.md) | [pstack](SOURCES.md) |
+| principle-build-the-lever | [用工具执行和验证重复操作](../skills/principle-build-the-lever/SKILL.md) | [pstack](SOURCES.md) |
+| principle-encode-lessons-in-structure | [把经验写入规则或检查](../skills/principle-encode-lessons-in-structure/SKILL.md) | [pstack](SOURCES.md) |
+| principle-exhaust-the-design-space | [比较多个设计方向](../skills/principle-exhaust-the-design-space/SKILL.md) | [pstack](SOURCES.md) |
+| principle-experience-first | [优先考虑用户体验](../skills/principle-experience-first/SKILL.md) | [pstack](SOURCES.md) |
+| principle-fix-root-causes | [定位并解决根因](../skills/principle-fix-root-causes/SKILL.md) | [pstack](SOURCES.md) |
+| principle-foundational-thinking | [先理清数据结构与不变量](../skills/principle-foundational-thinking/SKILL.md) | [pstack](SOURCES.md) |
+| principle-guard-the-context-window | [控制上下文用量](../skills/principle-guard-the-context-window/SKILL.md) | [pstack](SOURCES.md) |
+| principle-laziness-protocol | [减少不必要的实现](../skills/principle-laziness-protocol/SKILL.md) | [pstack](SOURCES.md) |
+| principle-make-operations-idempotent | [让操作可以安全重试](../skills/principle-make-operations-idempotent/SKILL.md) | [pstack](SOURCES.md) |
+| principle-migrate-callers-then-delete-legacy-apis | [迁移调用方后移除旧接口](../skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md) | [pstack](SOURCES.md) |
+| principle-minimize-reader-load | [降低理解代码的成本](../skills/principle-minimize-reader-load/SKILL.md) | [pstack](SOURCES.md) |
+| principle-never-block-on-the-human | [自主推进已授权的可逆工作](../skills/principle-never-block-on-the-human/SKILL.md) | [pstack](SOURCES.md) |
+| principle-outcome-oriented-execution | [围绕目标组织迁移](../skills/principle-outcome-oriented-execution/SKILL.md) | [pstack](SOURCES.md) |
+| principle-prove-it-works | [用运行证据验证结果](../skills/principle-prove-it-works/SKILL.md) | [pstack](SOURCES.md) |
+| principle-redesign-from-first-principles | [依据核心需求重新设计](../skills/principle-redesign-from-first-principles/SKILL.md) | [pstack](SOURCES.md) |
+| principle-separate-before-serializing-shared-state | [隔离并发写入](../skills/principle-separate-before-serializing-shared-state/SKILL.md) | [pstack](SOURCES.md) |
+| principle-sequence-verifiable-units | [拆分并逐步验证改动](../skills/principle-sequence-verifiable-units/SKILL.md) | [pstack](SOURCES.md) |
+| principle-subtract-before-you-add | [先简化再扩展](../skills/principle-subtract-before-you-add/SKILL.md) | [pstack](SOURCES.md) |
+| principle-type-system-discipline | [用类型约束合法状态](../skills/principle-type-system-discipline/SKILL.md) | [pstack](SOURCES.md) |
 | rough-handwriting-notes | [黑底白字 · 笨拙手写](../skills/rough-handwriting-notes/SKILL.md) | [独立仓库](https://github.com/Melon1234123/rough-handwriting-notes)；2026-10-23 新增 |
 | wps-ppt-to-images | [WPS PPT转图片版](../skills/wps-ppt-to-images/SKILL.md) | [独立仓库](https://github.com/Melon1234123/wps-ppt-to-images)；2026-10-20新增 |
 | ablation-planner | [ablation-planner](../skills/ablation-planner/SKILL.md) | [上游](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)；本机快照 |

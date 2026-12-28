@@ -10,6 +10,7 @@
 | humanizer | 本机 README 指向 blader/humanizer |
 | frontend-design | 本机许可证与 Anthropic 技能来源；保留本地正文 |
 | Superpowers 插件 | 插件 metadata 指向 obra/superpowers，记录版本 6.3.0 |
+| pstack | [poteto/plugins @ 74dd229](https://github.com/poteto/plugins/tree/74dd2291e8e37b12fd6dc49b2acbd655c6bdaf12/pstack/skills) 的 34 个技能，保留 [Lauren Tan 的 MIT 许可证](../skills/poteto-mode/LICENSE)。Codex 版将显式调用配置移至 `agents/openai.yaml`，补充工具映射及模型、会话和发布权限说明。 |
 | 其他本地目录 | 保存当前文件；没有足够本机来源元数据的，不臆造可验证的上游版本 |
 
 ARIS 技能目录之外的共享资料已实体化；补齐的脚本/模板路径列在机器清单 `supplemented_files`。已修正可确定目标的旧 shared-references Markdown 相对链接，改动文件列在 `portability_link_repairs`。其余技能正文保持快照，不对原工作流作兼容性保证。
